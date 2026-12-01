@@ -185,3 +185,10 @@ Daily HEAD-check against gesetze-im-internet.de. Each section below lists laws t
 - **AO** — upstream `Last-Modified: Mon, 23 Nov 2026 21:00:06 GMT` (ETag `"33275-660f7e0e3…`, was `"3326f-65f00f707…`)
 - **StVG** — upstream `Last-Modified: Wed, 25 Nov 2026 20:55:02 GMT` (ETag `"14685-661200a7a…`, was `"14598-65f00f6ca…`)
 - **TKG** — upstream `Last-Modified: Wed, 25 Nov 2026 20:55:12 GMT` (ETag `"267a9-661200b0a…`, was `"267ce-65eecd91b…`)
+
+## 2026-12-01T23:55:01+00:00
+
+2 laws drifted upstream since last sync:
+
+- **StPO** — upstream `Last-Modified: Mon, 30 Nov 2026 20:55:10 GMT` (ETag `"31b5d-66184a028…`, was `"31b97-65f658c15…`)
+- **ZPO** — upstream `Last-Modified: Mon, 30 Nov 2026 20:55:07 GMT` (ETag `"3be0f-661849ff5…`, was `"3be0c-66148465f…`)
