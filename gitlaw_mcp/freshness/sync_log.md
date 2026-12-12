@@ -214,3 +214,9 @@ Daily HEAD-check against gesetze-im-internet.de. Each section below lists laws t
 1 laws drifted upstream since last sync:
 
 - **HGB** — upstream `Last-Modified: Wed, 09 Dec 2026 20:55:05 GMT` (ETag `"357ad-66239ac67…`, was `"357b0-661d51734…`)
+
+## 2026-12-12T20:46:17+00:00
+
+1 laws drifted upstream since last sync:
+
+- **GwG** — upstream `Last-Modified: Fri, 11 Dec 2026 20:55:11 GMT` (ETag `"13fa2-66261e878…`, was `"13fc0-65a5d2e4a…`)
