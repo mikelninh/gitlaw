@@ -220,3 +220,15 @@ Daily HEAD-check against gesetze-im-internet.de. Each section below lists laws t
 1 laws drifted upstream since last sync:
 
 - **GwG** — upstream `Last-Modified: Fri, 11 Dec 2026 20:55:11 GMT` (ETag `"13fa2-66261e878…`, was `"13fc0-65a5d2e4a…`)
+
+## 2026-12-20T10:52:16+00:00
+
+7 laws drifted upstream since last sync:
+
+- **BDSG** — upstream `Last-Modified: Wed, 16 Dec 2026 20:55:11 GMT` (ETag `"b61a-662c67dae7…`, was `"b642-660a758e0b…`)
+- **SGB III** — upstream `Last-Modified: Thu, 17 Dec 2026 20:55:15 GMT` (ETag `"23a3b-662da9bc1…`, was `"23a29-65ccccb0d…`)
+- **SGB IV** — upstream `Last-Modified: Thu, 17 Dec 2026 20:55:26 GMT` (ETag `"1e168-662da9c6c…`, was `"1e120-658f31501…`)
+- **SGB V** — upstream `Last-Modified: Thu, 17 Dec 2026 20:55:12 GMT` (ETag `"985d5-662da9b87…`, was `"98491-6601a86cd…`)
+- **SGB VI** — upstream `Last-Modified: Fri, 18 Dec 2026 20:55:09 GMT` (ETag `"416fc-662eeb937…`, was `"416d1-65e4b024a…`)
+- **SGB XI** — upstream `Last-Modified: Thu, 17 Dec 2026 20:55:18 GMT` (ETag `"306d2-662da9bf0…`, was `"304b5-65ccccb2b…`)
+- **SGB XII** — upstream `Last-Modified: Thu, 17 Dec 2026 20:55:32 GMT` (ETag `"14d67-662da9cba…`, was `"14d87-657ed9162…`)
