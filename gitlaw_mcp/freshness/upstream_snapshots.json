@@ -1,222 +1,222 @@
 {
   "schema_version": "1.0",
-  "last_full_sync_at_utc": "2026-12-20T10:52:16+00:00",
+  "last_full_sync_at_utc": "2026-12-25T12:16:10+00:00",
   "snapshots": {
     "BGB": {
-      "etag": "\"728a0-661acdbedfe8e\"",
-      "last_modified_upstream": "Wed, 02 Dec 2026 20:55:12 GMT",
+      "etag": "\"72a8f-6633f30e3e92b\"",
+      "last_modified_upstream": "Tue, 22 Dec 2026 20:55:14 GMT",
       "first_seen_at_utc": "2026-05-28T18:20:35+00:00",
-      "last_checked_at_utc": "2026-12-20T10:51:48+00:00"
+      "last_checked_at_utc": "2026-12-25T12:15:50+00:00"
     },
     "StGB": {
-      "etag": "\"23004-65c90832400ba\"",
-      "last_modified_upstream": "Mon, 28 Sep 2026 20:00:05 GMT",
+      "etag": "\"23010-6632b1279f4fd\"",
+      "last_modified_upstream": "Mon, 21 Dec 2026 20:55:04 GMT",
       "first_seen_at_utc": "2026-05-28T18:20:35+00:00",
-      "last_checked_at_utc": "2026-12-20T10:51:50+00:00"
+      "last_checked_at_utc": "2026-12-25T12:15:52+00:00"
     },
     "GG": {
       "etag": "\"daa8-65128127ec2cb\"",
       "last_modified_upstream": "Wed, 06 May 2026 15:46:51 GMT",
       "first_seen_at_utc": "2026-05-28T18:20:35+00:00",
-      "last_checked_at_utc": "2026-12-20T10:51:50+00:00"
+      "last_checked_at_utc": "2026-12-25T12:15:52+00:00"
     },
     "StPO": {
       "etag": "\"31bac-661d51774edf1\"",
       "last_modified_upstream": "Fri, 04 Dec 2026 20:55:09 GMT",
       "first_seen_at_utc": "2026-05-28T18:20:36+00:00",
-      "last_checked_at_utc": "2026-12-20T10:51:51+00:00"
+      "last_checked_at_utc": "2026-12-25T12:15:53+00:00"
     },
     "ZPO": {
-      "etag": "\"3be0f-661849ff566e9\"",
-      "last_modified_upstream": "Mon, 30 Nov 2026 20:55:07 GMT",
+      "etag": "\"3be1b-663534e4b8b87\"",
+      "last_modified_upstream": "Wed, 23 Dec 2026 20:55:07 GMT",
       "first_seen_at_utc": "2026-05-28T18:20:36+00:00",
-      "last_checked_at_utc": "2026-12-20T10:51:52+00:00"
+      "last_checked_at_utc": "2026-12-25T12:15:53+00:00"
     },
     "HGB": {
-      "etag": "\"357ad-66239ac67b13c\"",
-      "last_modified_upstream": "Wed, 09 Dec 2026 20:55:05 GMT",
+      "etag": "\"357b1-6633f31242eb8\"",
+      "last_modified_upstream": "Tue, 22 Dec 2026 20:55:18 GMT",
       "first_seen_at_utc": "2026-05-28T18:20:36+00:00",
-      "last_checked_at_utc": "2026-12-20T10:51:53+00:00"
+      "last_checked_at_utc": "2026-12-25T12:15:54+00:00"
     },
     "AO": {
-      "etag": "\"33275-660f7e0e371b8\"",
-      "last_modified_upstream": "Mon, 23 Nov 2026 21:00:06 GMT",
+      "etag": "\"332dd-6633f31760862\"",
+      "last_modified_upstream": "Tue, 22 Dec 2026 20:55:24 GMT",
       "first_seen_at_utc": "2026-05-28T18:20:36+00:00",
-      "last_checked_at_utc": "2026-12-20T10:51:54+00:00"
+      "last_checked_at_utc": "2026-12-25T12:15:54+00:00"
     },
     "KSchG": {
       "etag": "\"2990-65128168f11b7\"",
       "last_modified_upstream": "Wed, 06 May 2026 15:47:59 GMT",
       "first_seen_at_utc": "2026-05-28T18:20:36+00:00",
-      "last_checked_at_utc": "2026-12-20T10:51:54+00:00"
+      "last_checked_at_utc": "2026-12-25T12:15:55+00:00"
     },
     "BUrlG": {
       "etag": "\"13d0-5b1058e4629bb\"",
       "last_modified_upstream": "Tue, 06 Oct 2020 19:25:03 GMT",
       "first_seen_at_utc": "2026-05-28T18:20:36+00:00",
-      "last_checked_at_utc": "2026-12-20T10:51:55+00:00"
+      "last_checked_at_utc": "2026-12-25T12:15:55+00:00"
     },
     "ArbZG": {
       "etag": "\"32d6-62a9787c4c13f\"",
       "last_modified_upstream": "Tue, 31 Dec 2024 21:22:46 GMT",
       "first_seen_at_utc": "2026-05-28T18:20:36+00:00",
-      "last_checked_at_utc": "2026-12-20T10:51:56+00:00"
+      "last_checked_at_utc": "2026-12-25T12:15:56+00:00"
     },
     "ArbSchG": {
-      "etag": "\"3c0a-651280fdb063f\"",
-      "last_modified_upstream": "Wed, 06 May 2026 15:46:06 GMT",
+      "etag": "\"3c44-6633f334c03fb\"",
+      "last_modified_upstream": "Tue, 22 Dec 2026 20:55:54 GMT",
       "first_seen_at_utc": "2026-05-28T18:20:36+00:00",
-      "last_checked_at_utc": "2026-12-20T10:51:57+00:00"
+      "last_checked_at_utc": "2026-12-25T12:15:56+00:00"
     },
     "BetrVG": {
-      "etag": "\"bdf3-656837758b233\"",
-      "last_modified_upstream": "Mon, 13 Jul 2026 19:55:03 GMT",
+      "etag": "\"be2e-6633f303cea11\"",
+      "last_modified_upstream": "Tue, 22 Dec 2026 20:55:03 GMT",
       "first_seen_at_utc": "2026-05-28T18:20:37+00:00",
-      "last_checked_at_utc": "2026-12-20T10:51:57+00:00"
+      "last_checked_at_utc": "2026-12-25T12:15:57+00:00"
     },
     "BEEG": {
       "etag": "\"520e-651283d380955\"",
       "last_modified_upstream": "Wed, 06 May 2026 15:58:47 GMT",
       "first_seen_at_utc": "2026-05-28T18:20:37+00:00",
-      "last_checked_at_utc": "2026-12-20T10:51:58+00:00"
+      "last_checked_at_utc": "2026-12-25T12:15:57+00:00"
     },
     "AufenthG": {
       "etag": "\"28766-65ed8bd627ab6\"",
       "last_modified_upstream": "Tue, 27 Oct 2026 21:00:43 GMT",
       "first_seen_at_utc": "2026-05-28T18:20:37+00:00",
-      "last_checked_at_utc": "2026-12-20T10:51:59+00:00"
+      "last_checked_at_utc": "2026-12-25T12:15:58+00:00"
     },
     "IfSG": {
       "etag": "\"14d84-6602ea48f52e5\"",
       "last_modified_upstream": "Fri, 13 Nov 2026 20:55:05 GMT",
       "first_seen_at_utc": "2026-05-28T18:20:37+00:00",
-      "last_checked_at_utc": "2026-12-20T10:52:00+00:00"
+      "last_checked_at_utc": "2026-12-25T12:15:59+00:00"
     },
     "BDSG": {
       "etag": "\"b61a-662c67dae768b\"",
       "last_modified_upstream": "Wed, 16 Dec 2026 20:55:11 GMT",
       "first_seen_at_utc": "2026-05-28T18:20:37+00:00",
-      "last_checked_at_utc": "2026-12-20T10:52:01+00:00"
+      "last_checked_at_utc": "2026-12-25T12:15:59+00:00"
     },
     "GwG": {
       "etag": "\"13fa2-66261e87883b2\"",
       "last_modified_upstream": "Fri, 11 Dec 2026 20:55:11 GMT",
       "first_seen_at_utc": "2026-05-28T18:20:37+00:00",
-      "last_checked_at_utc": "2026-12-20T10:52:02+00:00"
+      "last_checked_at_utc": "2026-12-25T12:16:00+00:00"
     },
     "NetzDG": {
       "etag": "\"e15-651283f5f903b\"",
       "last_modified_upstream": "Wed, 06 May 2026 15:59:24 GMT",
       "first_seen_at_utc": "2026-05-28T18:20:37+00:00",
-      "last_checked_at_utc": "2026-12-20T10:52:03+00:00"
+      "last_checked_at_utc": "2026-12-25T12:16:00+00:00"
     },
     "BImSchG": {
       "etag": "\"13d78-660bb87212ee4\"",
       "last_modified_upstream": "Fri, 20 Nov 2026 21:00:02 GMT",
       "first_seen_at_utc": "2026-05-28T18:20:37+00:00",
-      "last_checked_at_utc": "2026-12-20T10:52:03+00:00"
+      "last_checked_at_utc": "2026-12-25T12:16:01+00:00"
     },
     "StVG": {
       "etag": "\"14653-661c0f9417717\"",
       "last_modified_upstream": "Thu, 03 Dec 2026 20:55:03 GMT",
       "first_seen_at_utc": "2026-05-28T18:20:38+00:00",
-      "last_checked_at_utc": "2026-12-20T10:52:04+00:00"
+      "last_checked_at_utc": "2026-12-25T12:16:01+00:00"
     },
     "StVO": {
       "etag": "\"b541f-652d1fd6387b0\"",
       "last_modified_upstream": "Wed, 27 May 2026 19:55:13 GMT",
       "first_seen_at_utc": "2026-05-28T18:20:38+00:00",
-      "last_checked_at_utc": "2026-12-20T10:52:05+00:00"
+      "last_checked_at_utc": "2026-12-25T12:16:02+00:00"
     },
     "TKG": {
       "etag": "\"267a9-661200b0abb4c\"",
       "last_modified_upstream": "Wed, 25 Nov 2026 20:55:12 GMT",
       "first_seen_at_utc": "2026-05-28T18:20:38+00:00",
-      "last_checked_at_utc": "2026-12-20T10:52:06+00:00"
+      "last_checked_at_utc": "2026-12-25T12:16:02+00:00"
     },
     "SGG": {
-      "etag": "\"cd46-65fde2d8eb3a9\"",
-      "last_modified_upstream": "Mon, 09 Nov 2026 20:55:11 GMT",
+      "etag": "\"cd3f-663534e777dd1\"",
+      "last_modified_upstream": "Wed, 23 Dec 2026 20:55:10 GMT",
       "first_seen_at_utc": "2026-05-28T18:20:38+00:00",
-      "last_checked_at_utc": "2026-12-20T10:52:06+00:00"
+      "last_checked_at_utc": "2026-12-25T12:16:03+00:00"
     },
     "VwGO": {
       "etag": "\"c360-65fde2d0ec4f3\"",
       "last_modified_upstream": "Mon, 09 Nov 2026 20:55:03 GMT",
       "first_seen_at_utc": "2026-05-28T18:20:38+00:00",
-      "last_checked_at_utc": "2026-12-20T10:52:07+00:00"
+      "last_checked_at_utc": "2026-12-25T12:16:03+00:00"
     },
     "LPartG": {
       "etag": "\"1b3c-6512820a6910b\"",
       "last_modified_upstream": "Wed, 06 May 2026 15:50:48 GMT",
       "first_seen_at_utc": "2026-05-28T18:20:38+00:00",
-      "last_checked_at_utc": "2026-12-20T10:52:08+00:00"
+      "last_checked_at_utc": "2026-12-25T12:16:04+00:00"
     },
     "SGB I": {
       "etag": "\"58cf-657b1384c079d\"",
       "last_modified_upstream": "Tue, 28 Jul 2026 19:55:25 GMT",
       "first_seen_at_utc": "2026-05-28T18:20:38+00:00",
-      "last_checked_at_utc": "2026-12-20T10:52:09+00:00"
+      "last_checked_at_utc": "2026-12-25T12:16:04+00:00"
     },
     "SGB II": {
-      "etag": "\"12a58-65eecd94fa995\"",
-      "last_modified_upstream": "Wed, 28 Oct 2026 21:00:11 GMT",
+      "etag": "\"12a67-66353507072c9\"",
+      "last_modified_upstream": "Wed, 23 Dec 2026 20:55:43 GMT",
       "first_seen_at_utc": "2026-05-28T18:20:38+00:00",
-      "last_checked_at_utc": "2026-12-20T10:52:10+00:00"
+      "last_checked_at_utc": "2026-12-25T12:16:05+00:00"
     },
     "SGB III": {
-      "etag": "\"23a3b-662da9bc1d7e4\"",
-      "last_modified_upstream": "Thu, 17 Dec 2026 20:55:15 GMT",
+      "etag": "\"23ab2-6633f32e6e0b0\"",
+      "last_modified_upstream": "Tue, 22 Dec 2026 20:55:48 GMT",
       "first_seen_at_utc": "2026-05-28T18:20:38+00:00",
-      "last_checked_at_utc": "2026-12-20T10:52:10+00:00"
+      "last_checked_at_utc": "2026-12-25T12:16:05+00:00"
     },
     "SGB IV": {
-      "etag": "\"1e168-662da9c6c3267\"",
-      "last_modified_upstream": "Thu, 17 Dec 2026 20:55:26 GMT",
+      "etag": "\"1e1c6-663534f9e6bc5\"",
+      "last_modified_upstream": "Wed, 23 Dec 2026 20:55:29 GMT",
       "first_seen_at_utc": "2026-05-28T18:20:39+00:00",
-      "last_checked_at_utc": "2026-12-20T10:52:11+00:00"
+      "last_checked_at_utc": "2026-12-25T12:16:06+00:00"
     },
     "SGB V": {
-      "etag": "\"985d5-662da9b87bc80\"",
-      "last_modified_upstream": "Thu, 17 Dec 2026 20:55:12 GMT",
+      "etag": "\"9e117-663534ee7dc30\"",
+      "last_modified_upstream": "Wed, 23 Dec 2026 20:55:17 GMT",
       "first_seen_at_utc": "2026-05-28T18:20:39+00:00",
-      "last_checked_at_utc": "2026-12-20T10:52:11+00:00"
+      "last_checked_at_utc": "2026-12-25T12:16:06+00:00"
     },
     "SGB VI": {
-      "etag": "\"416fc-662eeb9374f87\"",
-      "last_modified_upstream": "Fri, 18 Dec 2026 20:55:09 GMT",
+      "etag": "\"41741-6632b13fabb87\"",
+      "last_modified_upstream": "Mon, 21 Dec 2026 20:55:30 GMT",
       "first_seen_at_utc": "2026-05-28T18:20:39+00:00",
-      "last_checked_at_utc": "2026-12-20T10:52:12+00:00"
+      "last_checked_at_utc": "2026-12-25T12:16:07+00:00"
     },
     "SGB VII": {
-      "etag": "\"18e85-6557df6263e61\"",
-      "last_modified_upstream": "Tue, 30 Jun 2026 19:55:49 GMT",
+      "etag": "\"18ecc-663534f821995\"",
+      "last_modified_upstream": "Wed, 23 Dec 2026 20:55:27 GMT",
       "first_seen_at_utc": "2026-05-28T18:20:39+00:00",
-      "last_checked_at_utc": "2026-12-20T10:52:13+00:00"
+      "last_checked_at_utc": "2026-12-25T12:16:08+00:00"
     },
     "SGB VIII": {
       "etag": "\"12818-657ed912d785c\"",
       "last_modified_upstream": "Fri, 31 Jul 2026 19:55:14 GMT",
       "first_seen_at_utc": "2026-05-28T18:20:39+00:00",
-      "last_checked_at_utc": "2026-12-20T10:52:14+00:00"
+      "last_checked_at_utc": "2026-12-25T12:16:08+00:00"
     },
     "SGB X": {
-      "etag": "\"eeab-65e4b01ff86ab\"",
-      "last_modified_upstream": "Tue, 20 Oct 2026 19:55:09 GMT",
+      "etag": "\"eee2-663534f5cfd56\"",
+      "last_modified_upstream": "Wed, 23 Dec 2026 20:55:25 GMT",
       "first_seen_at_utc": "2026-05-28T18:20:39+00:00",
-      "last_checked_at_utc": "2026-12-20T10:52:14+00:00"
+      "last_checked_at_utc": "2026-12-25T12:16:09+00:00"
     },
     "SGB XI": {
       "etag": "\"306d2-662da9bf02b93\"",
       "last_modified_upstream": "Thu, 17 Dec 2026 20:55:18 GMT",
       "first_seen_at_utc": "2026-05-28T18:20:40+00:00",
-      "last_checked_at_utc": "2026-12-20T10:52:15+00:00"
+      "last_checked_at_utc": "2026-12-25T12:16:09+00:00"
     },
     "SGB XII": {
-      "etag": "\"14d67-662da9cba04cb\"",
-      "last_modified_upstream": "Thu, 17 Dec 2026 20:55:32 GMT",
+      "etag": "\"14c8e-6632b14c242f8\"",
+      "last_modified_upstream": "Mon, 21 Dec 2026 20:55:43 GMT",
       "first_seen_at_utc": "2026-05-28T18:20:40+00:00",
-      "last_checked_at_utc": "2026-12-20T10:52:16+00:00"
+      "last_checked_at_utc": "2026-12-25T12:16:10+00:00"
     }
   }
 }
